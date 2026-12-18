@@ -46,7 +46,7 @@ export const Register = () => {
         </div>
 
         <form onSubmit={handleSubmit}>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+          <div className="grid-2">
             <div className="form-group">
               <label className="form-label">Full Name</label>
               <input type="text" name="name" className="form-input" value={formData.name} onChange={handleChange} placeholder="John Doe" required />
@@ -62,7 +62,7 @@ export const Register = () => {
             <input type="email" name="email" className="form-input" value={formData.email} onChange={handleChange} placeholder="john.doe@healthcare.com" required />
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+          <div className="grid-2">
             <div className="form-group">
               <label className="form-label">Password</label>
               <input type="password" name="password" className="form-input" value={formData.password} onChange={handleChange} placeholder="••••••••" required />
@@ -73,7 +73,7 @@ export const Register = () => {
             </div>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+          <div className="grid-2">
             <div className="form-group">
               <label className="form-label">Department</label>
               <select name="department" className="form-select" value={formData.department} onChange={handleChange}>

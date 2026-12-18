@@ -42,7 +42,7 @@ export const Profile = () => {
         </div>
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: '340px 1fr', gap: '1.5rem' }}>
+      <div className="layout-aside-left">
         {/* Profile Card */}
         <div className="stat-card" style={{ flexDirection: 'column', alignItems: 'center', textAlign: 'center', padding: '2rem' }}>
           <div className="brand-icon" style={{ width: '72px', height: '72px', fontSize: '2.2rem', borderRadius: '50%', marginBottom: '1rem' }}>

@@ -119,11 +119,11 @@ export const ClaimDetail = () => {
       </div>
 
       {/* Claim Detail Cards */}
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 360px', gap: '1.5rem' }}>
+      <div className="layout-with-aside">
         <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
           <div className="stat-card" style={{ flexDirection: 'column', alignItems: 'stretch', gap: '1rem' }}>
             <h3 style={{ fontSize: '1.1rem', fontWeight: 800 }}>Claim Overview & Financials</h3>
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '1rem', background: '#f8fafc', padding: '1rem', borderRadius: 'var(--radius-md)' }}>
+            <div className="grid-3" style={{ background: '#f8fafc', padding: '1rem', borderRadius: 'var(--radius-md)' }}>
               <div>
                 <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>Claim Amount</div>
                 <div style={{ fontSize: '1.4rem', fontWeight: 800, color: 'var(--primary)' }}>${claim.claimAmount?.toLocaleString()}</div>

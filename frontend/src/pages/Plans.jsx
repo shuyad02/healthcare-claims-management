@@ -79,7 +79,7 @@ export const Plans = () => {
         )}
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '1.5rem' }}>
+      <div className="plans-grid">
         {loading ? (
           <div style={{ colSpan: 'all', padding: '3rem', textAlign: 'center', color: 'var(--text-muted)' }}>
             Loading available healthcare packages...
@@ -161,7 +161,7 @@ export const Plans = () => {
             <textarea className="form-textarea" rows="3" placeholder="Plan scope and benefit highlights..." value={formData.description} onChange={(e) => setFormData({ ...formData, description: e.target.value })}></textarea>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+          <div className="grid-2">
             <div className="form-group">
               <label className="form-label">Coverage Amount ($)</label>
               <input type="number" step="0.01" className="form-input" placeholder="50000" value={formData.coverageAmount} onChange={(e) => setFormData({ ...formData, coverageAmount: e.target.value })} required />

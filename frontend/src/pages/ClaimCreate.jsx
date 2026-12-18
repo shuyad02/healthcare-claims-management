@@ -107,7 +107,7 @@ export const ClaimCreate = () => {
         </div>
       </div>
 
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 340px', gap: '1.5rem' }}>
+      <div className="layout-with-aside">
         <div className="form-card" style={{ maxWidth: '100%' }}>
           <form onSubmit={handleSubmit}>
             {(user?.role === 'ROLE_ADMIN' || user?.role === 'ROLE_HR_OFFICER') && (
@@ -144,7 +144,7 @@ export const ClaimCreate = () => {
               </select>
             </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
+            <div className="grid-2">
               <div className="form-group">
                 <label className="form-label">Claim Type</label>
                 <select
